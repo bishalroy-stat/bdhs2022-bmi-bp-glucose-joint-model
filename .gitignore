@@ -1,0 +1,21 @@
+# DHS microdata must not be redistributed
+*.dta
+*.DTA
+*.sav
+*.sas7bdat
+*.dct
+*.zip
+# model output and derived individual-level data
+output/
+*.rds
+*.RData
+*.csv
+*.docx
+# R, Python, Node, Stan
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+node_modules/
+package*.json
+*.exe
