@@ -1,6 +1,8 @@
-# Sex differences in the joint distribution of BMI, hypertension and diabetes in Bangladesh (BDHS 2022)
+# Sex differences in how BMI, blood pressure and glycaemic status are linked in Bangladesh (BDHS 2022)
 
-Analysis code for a paper on whether BMI, blood pressure and glycaemic status are linked differently in men and women in Bangladesh. The full reference will be added on publication.
+Analysis code for the paper:
+
+> *Sex differences in how body mass index, blood pressure and glycaemic status are linked among adults in Bangladesh: a Bayesian joint modelling study of the 2022 Demographic and Health Survey.*
 
 The model jointly analyses three outcomes in 13,126 adults aged 18 years or older (6,002 men and 7,124 women) in 674 primary sampling units (PSUs):
 
