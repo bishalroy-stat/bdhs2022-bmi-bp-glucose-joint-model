@@ -44,7 +44,7 @@ Run everything from the repository folder, in this order.
 | 5 | Other `run_*.R` files | Fit the comparison and sensitivity models (table below) |
 | 6 | `04b_tables.R`, `10_cooccurrence_table1.R`, `11_table2_pvalues.R` | Survey-weighted descriptive tables |
 | 7 | `07_figure_export.R`, `09_standardised_prevalence.R`, `12_figS2_bmi_by_fortnight.R` | Summaries for the figures and Table 3 (`07` needs the main and `bmicov` fits) |
-| 8 | `08_vif_check.R` | Collinearity check |
+| 8 | `08_vif_check.R`, `12b_fortnight_by_sex.R` | Collinearity check; check that glucose fell over fieldwork similarly in men and women |
 | 9 | `python 13_figures.py <output folder>` | Figures 1–3 and S1–S3 |
 | 10 | `node 14_word_tables.js <output folder>` | Tables 1–3 and S1–S4 as Word files |
 
@@ -84,6 +84,7 @@ Every `run_*.R` file calls `05_joint_model.R` (fit) and `06_post_fit.R` (leave-o
 | Figure 2, Figure S3 | `run_main.R`, `run_bmicov.R`, `07_figure_export.R` |
 | Figure S1 | `03_final_data_table1.R` |
 | Figure S2 | `05a_measurement_qc.R`, `12_figS2_bmi_by_fortnight.R` |
+| Fall in glucose over fieldwork by sex (Results text) | `12b_fortnight_by_sex.R` |
 
 `14_word_tables.js` also reads `tables/tables_content.json`, a file with the summary estimates of Tables 3 and S2–S4 taken from the logs of the model scripts. It is not included here until the paper is published.
 
